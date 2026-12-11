@@ -1,0 +1,7 @@
+area_id,area_name,location,ward_number,responsible_person,contact_number,status
+1,Ward 1,Gandhi Nagar,1,Ramesh Kumar,9876500101,Active
+2,Ward 2,Shastri Colony,2,Sunita Devi,9876500102,Active
+3,Ward 3,Nehru Park Road,3,Amit Singh,9876500103,Active
+4,Residential Area A,Green Valley,4,Priya Sharma,9876500104,Active
+5,Market Area,Central Market,5,Vijay Yadav,9876500105,Active
+6,Commercial Area,Station Road,6,Neha Gupta,9876500106,Active

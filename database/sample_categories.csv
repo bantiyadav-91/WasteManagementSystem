@@ -1,0 +1,9 @@
+category_id,category_name,description,waste_type,recycling_status
+1,Organic Waste,"Food scraps, garden waste and other biodegradable matter sent for composting.",Biodegradable,Recyclable
+2,Plastic Waste,"Bottles, bags and packaging plastic separated for partial recycling.",Non-Biodegradable,Partially Recyclable
+3,Paper Waste,"Newspapers, cartons and office paper collected in dry form.",Biodegradable,Recyclable
+4,Glass Waste,Bottles and broken glass stored separately for recycling.,Non-Biodegradable,Recyclable
+5,Metal Waste,"Cans, foil and small scrap metal sent to a recycler.",Non-Biodegradable,Recyclable
+6,Electronic Waste,Small discarded electrical items held for authorised e-waste handling.,Hazardous,Partially Recyclable
+7,Hazardous Waste,Household hazardous items such as paint cans and used batteries.,Hazardous,Non-Recyclable
+8,General Waste,Mixed residual waste that remains after segregation.,Mixed,Non-Recyclable

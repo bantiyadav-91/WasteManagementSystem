@@ -1,0 +1,24 @@
+series,label,kilograms,records
+category,Organic Waste,2450,11
+category,Plastic Waste,1680,7
+category,Paper Waste,1120,7
+category,Glass Waste,640,3
+category,Metal Waste,480,4
+category,Electronic Waste,310,4
+category,Hazardous Waste,190,1
+category,General Waste,1530,7
+area,Ward 1,1600,7
+area,Ward 2,1450,8
+area,Ward 3,1200,8
+area,Residential Area A,1350,6
+area,Market Area,1700,9
+area,Commercial Area,1100,6
+month,May 2026,1200,6
+month,Jun 2026,1350,6
+month,Jul 2026,1500,8
+month,Aug 2026,1280,7
+month,Sep 2026,1620,8
+month,Oct 2026,1450,9
+status,Pending,570,8
+status,Collected,5850,32
+status,Processed,2550,12
